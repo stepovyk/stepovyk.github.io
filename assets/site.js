@@ -19,6 +19,17 @@
     try { await navigator.clipboard.writeText(url); say(copied); } catch (_) { say(url); }
   }));
 
+  document.querySelectorAll('.viewer').forEach(viewer => {
+    const big = viewer.querySelector('img');
+    viewer.closest('.gallery').querySelectorAll('.shots a').forEach(a => a.addEventListener('click', e => {
+      e.preventDefault();
+      big.src = a.href;
+      big.alt = a.querySelector('img').alt;
+      viewer.showModal();
+    }));
+    viewer.addEventListener('click', () => viewer.close());
+  });
+
   document.querySelectorAll('[popover] a').forEach(a => a.addEventListener('click', () => a.closest('[popover]').hidePopover()));
 
   const links = new Map([...document.querySelectorAll('.nav a[href^="#"]')].map(a => [a.hash.slice(1), a]));
