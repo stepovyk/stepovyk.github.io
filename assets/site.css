@@ -355,3 +355,6 @@ main:has(>.lost)+footer{margin-top:0}
   .card,.release,.price,.banner picture,.menu{border-radius:calc(var(--r-card) * var(--squircle))}
   .faq details,.form input[type=email],.form input[type=text],.form textarea,.shots img,.shots a,.viewer img,.summary{border-radius:calc(var(--r-small) * var(--squircle))}
 }
+.skip{position:fixed;top:8px;left:8px;z-index:300}
+.skip:not(:focus-visible){clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap;padding:0}
+main:focus{outline:none}
