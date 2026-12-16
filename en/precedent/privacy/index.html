@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Precedent Privacy Policy and Terms – Stepovyk</title>
-<meta name="description" content="Precedent is an app for Jira and Confluence: what it stores, who can see it and the terms of use. Data never leaves Atlassian.">
+<meta name="description" content="Precedent is an app for Jira and Confluence: what it stores, who can see it and the terms of use. Data stays in Atlassian.">
 <link rel="canonical" href="https://stepovyk.github.io/en/precedent/privacy/">
 <link rel="alternate" hreflang="uk" href="https://stepovyk.github.io/precedent/privacy/">
 <link rel="alternate" hreflang="en" href="https://stepovyk.github.io/en/precedent/privacy/">
@@ -16,7 +16,7 @@
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="Stepovyk">
 <meta property="og:title" content="Precedent Privacy Policy and Terms – Stepovyk">
-<meta property="og:description" content="Precedent is an app for Jira and Confluence: what it stores, who can see it and the terms of use. Data never leaves Atlassian.">
+<meta property="og:description" content="Precedent is an app for Jira and Confluence: what it stores, who can see it and the terms of use. Data stays in Atlassian.">
 <meta property="og:url" content="https://stepovyk.github.io/en/precedent/privacy/">
 <meta property="og:image" content="https://stepovyk.github.io/assets/og.png?v=b82a593a">
 <meta property="og:image:width" content="1200">
@@ -73,17 +73,18 @@
 <p class="dated">Precedent, an app for Jira and Confluence by the developer Stepovyk (“we”). Version of December 17, 2026.</p>
   </div>
 <div class="narrow sheet prose">
-<div class="summary"><p><strong>In short.</strong> Precedent runs entirely on Atlassian Forge. Your decisions and rulings are stored in your own Atlassian site, the app calls no outside services, and every screen shows only what you are already allowed to see.</p></div>
+<div class="summary"><p><strong>In short.</strong> Precedent runs entirely on Atlassian Forge. Your decisions and rulings are stored in your own Atlassian site, the app calls no outside services, and people see decisions and issues only where they already have access.</p></div>
 <h2>1. What Precedent stores</h2>
-<p>In the Forge storage of your Atlassian site Precedent keeps decisions – their wording, reasons, the options chosen and rejected, the date, the source page or comment with its title, and the Atlassian account ID of the person who made or recorded the decision – and rulings: the key, ID and summary of Jira issues that went against a decision, their state (conflict, exception requested, granted, declined, not related), the reason written for an exception and the account ID of the person who acted.</p>
+<p>In the Forge storage of your Atlassian site, Precedent keeps decisions – their wording, reasons, the options chosen and rejected, key terms, status, the date, the source page or comment with its title and link, and the Atlassian account IDs of the person who made or recorded the decision and of the last person who edited it or changed its status – and rulings: the key, ID and summary of Jira issues that went against a decision, their state (conflict, exception requested, granted, declined, not related), the terms that matched, the reason written when an exception was requested, granted or declined, and the account ID of the person who acted. Display names are not stored: Precedent looks them up only when it shows a decision.</p>
 <h2>2. What Precedent reads and writes</h2>
-<p>Precedent reads Confluence pages when they are created or updated to find decision elements, Jira issues when they are created or edited to check them against decisions, Jira comments that start with “Decision:”, and the display names of decision owners, which it looks up when a screen is shown and never stores. When someone requests, grants or declines an exception, Precedent adds a comment to the Jira issue on that person’s behalf.</p>
+<p>Precedent reads Confluence pages when they are created or updated to find decision elements, Jira issues when they are created or edited to check them against decisions, new and edited Jira comments, to find those that start with “Decision:”, and the display names of decision owners. When someone requests, grants or declines an exception, Precedent adds a comment to the Jira issue on that person’s behalf; a request also mentions the decision owner, who gets a Jira notification.</p>
+<p>In Rovo, the Precedent agent can search and read decisions, check an issue or the text of a proposal against them (the text is not stored) and, once the user confirms the wording, record a new decision in that user’s name. If a site admin enables external MCP access for Precedent, AI tools people connect through Atlassian’s Rovo MCP server can call the same actions with their own permissions; what those tools do with the answers is governed by their own terms.</p>
 <h2>3. Who can see it</h2>
-<p>Every screen and Rovo answer is filtered by the viewer’s own permissions: a decision taken from a Confluence page or a Jira comment is shown only to people who can open that page or issue, and issues are listed only to people who can browse them. Only the owner of a decision or a Jira administrator can grant or decline exceptions, edit, overrule or reinstate it.</p>
-<h2>4. Where the data lives and how long</h2>
-<p>All data stays inside Atlassian’s infrastructure in your site’s Forge storage; we have no servers and no copy of it. Deleting a Jira issue removes its rulings, and removing a decision element from a page or deleting a “Decision:” comment withdraws the decision. When the app is uninstalled, Atlassian deletes its data.</p>
+<p>A decision taken from a Confluence page or a Jira comment is shown only to people who can open that page or issue, and issues are listed only to people who can browse them. Decisions recorded in Precedent or through Rovo without a source page are visible to everyone who can open Precedent. The badge on a Jira issue is shown to everyone who can see the issue and lists the numbers of the decisions the issue goes against, even decisions whose source page or issue that person cannot open; their content stays hidden. Only the owner of a decision or a Jira administrator can grant or decline exceptions, edit, overrule or reinstate it.</p>
+<h2>4. Where the data lives and for how long</h2>
+<p>All data stays in your site’s Forge storage inside Atlassian’s infrastructure; we have no servers and no copy of it. Decisions are kept as your team’s history while the app is installed: removing a decision element from a page or deleting a “Decision:” comment marks the decision as withdrawn (unless it was edited in Precedent), and overruled decisions stay in the ledger. Deleting a Jira issue deletes its rulings and withdraws the decisions taken from its comments. When the app is uninstalled, Atlassian deletes its data after its recovery period (currently 28 days).</p>
 <h2 id="terms">5. Terms of use</h2>
-<p>Precedent is provided free of charge and as is, without warranty of any kind. You may install and use it on your Atlassian sites. We are not liable for any damages arising from its use. Decisions and rulings shown by Precedent are suggestions based on your team’s own records; people stay responsible for the decisions they make.</p>
+<p>Precedent is provided free of charge and as is, without warranty of any kind. You may install and use it on your Atlassian sites. To the extent permitted by law, we are not liable for any damages arising from its use. Decisions and rulings shown by Precedent are suggestions based on your team’s own records; people stay responsible for the decisions they make.</p>
 <h2>6. Changes</h2>
 <p>If this policy or these terms change, we will update this page and the date at the top.</p>
 <h2>7. Contact</h2>
