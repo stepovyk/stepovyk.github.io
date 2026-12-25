@@ -1,0 +1,21 @@
+{
+ "figures": [
+  {
+   "from": "2026-01",
+   "minWage": 8647,
+   "livingMinimum": 3328
+  },
+  {
+   "from": "2027-01",
+   "minWage": 9546,
+   "livingMinimum": 3691
+  }
+ ],
+ "tariffs": [
+  {
+   "from": "2024-06",
+   "electricity": 4.32,
+   "gas": 7.96
+  }
+ ]
+}

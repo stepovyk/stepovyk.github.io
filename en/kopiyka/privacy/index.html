@@ -77,74 +77,65 @@
 </nav>
   <div class="top narrow">
 <h1>Kopiyka Privacy Policy</h1>
-<p class="dated">Kopiyka app for Android (ua.steppe.kopiyka), developed by Stepovyk (“we”). Effective October 17, 2026</p>
+<p class="dated">Kopiyka app for Android (ua.steppe.kopiyka), developed by Stepovyk (“we”). Effective December 26, 2026</p>
   </div>
 <div class="narrow sheet prose">
-  <div class="summary"><p><strong>In short.</strong> Kopiyka works without an account. Accounts, transactions, budgets, goals and recurring payments are stored only on your device. There are no ads, analytics or trackers. Data leaves your device only when you use a feature that needs it, and only to the extent required. A shared budget is <span class="nw">end-to-end</span> encrypted on your phone – we cannot read its records.</p></div>
+  <div class="summary"><p><strong>In short.</strong> Kopiyka works without an account. Accounts, transactions, budgets, goals, debts and everything else you record are stored only on your device. There are no ads, analytics or trackers. Data leaves your device only when you use a feature that needs it, and only to the extent required. A shared budget is <span class="nw">end-to-end</span> encrypted on your phone – we cannot read its records.</p></div>
 
-  <h2 id="data">1. What data the app processes</h2>
-  <p>Kopiyka is a personal finance app. The accounts, transactions, categories, budgets, goals, debts and recurring payments you create are stored <strong>on your device</strong> in a local database. We have no access to them. If you turn on a shared budget yourself (<a href="#shared">section 4</a>), encrypted copies of your records are kept on our server in a way that only your devices – not we – can read.</p>
+  <h2 id="data">1. What data the app handles</h2>
+  <p>Kopiyka is a personal finance app. The accounts, transactions, categories, budgets, goals, debts, recurring payments, assets and liabilities, meter readings, shopping lists, warranties and sole proprietor settings you create are stored <strong>on your device</strong> in a local database. Photos of receipts and warranty cards are kept only in the app’s storage on that device. The developer has no access to them. If you turn on the shared budget yourself (<a href="#shared">section 4</a>), encrypted copies of your records are kept on our server in a form that only your devices can read, not us.</p>
 
-  <h2 id="bank-notifications">2. Automatic records from bank notifications (optional)</h2>
-  <p>If you turn on “Automatic bank records” and grant the app Android notification access, Kopiyka receives the notifications that appear on your phone. The app analyses only the notifications of the bank apps you enable in its settings and takes the amount, currency, merchant or sender and the last card digits from them to record the transaction in the account you chose. Other notifications are not read or stored.</p>
-  <p>To show the list of banks, the app remembers only the package names of the apps that posted payment notifications. All processing happens on your phone: neither the text nor the content of notifications is sent anywhere. You can turn the feature off and revoke access at any time in the app or in Android settings.</p>
+  <h2 id="bank-notifications">2. Automatic recording from bank notifications (optional)</h2>
+  <p>If you turn on “<span class="nw">Auto-record</span> payments” and give the app system access to notifications, Kopiyka receives the notifications that appear on your phone from Android and looks for an amount with a currency in them. From the notifications of the bank apps you turned on it takes the amount, the currency, the shop or sender and the last digits of the card to record a transaction in the account you chose. If a notification that looks like a payment comes from another app, Kopiyka remembers only the name of its package, so that it can suggest turning it on in the list of banks; the text itself is not kept. Other notifications are not kept. All of this happens on the phone: neither the text of notifications nor their contents are sent anywhere. You can turn the feature off and revoke the access at any time in the app or in Android settings.</p>
 
   <h2 id="monobank">3. monobank sync (optional)</h2>
-  <p>To connect monobank, you obtain a personal token yourself on the official api.monobank.ua website. The token gives <span class="nw">read-only</span> access to your statement, is stored encrypted (Android Keystore) only on your device and is sent exclusively to monobank servers (api.monobank.ua) to fetch balances and transactions. You can disconnect monobank in the settings at any time and revoke the token on api.monobank.ua.</p>
+  <p>If you connect monobank, the app uses your personal token from the official site api.monobank.ua. The token gives <span class="nw">read-only</span> access to statements, is stored encrypted (Android Keystore) on your device only and is sent only to monobank servers (api.monobank.ua) to get balances and transactions. You can disconnect monobank in settings at any time and revoke the token at api.monobank.ua.</p>
 
   <h2 id="shared">4. Shared budget and sync (optional)</h2>
-  <p>If you create or join a shared space, your records (accounts, transactions, categories, budgets, goals, debts, templates, recurring payments and the base currency) are synced between the space’s devices through our server on Cloudflare (the <span class="nw">kopiyka-sync</span> service, Cloudflare D1 storage).</p>
-  <p>Every record is encrypted on the device with the space key (<span class="nw">AES-256-GCM</span>) <strong>before</strong> it is sent. The key travels between your devices only inside the invitation link or the recovery key and never reaches the server, so we cannot read the contents of your records.</p>
-  <p>The server stores:</p>
-  <ul>
-    <li>the encrypted records, their technical identifiers, type (for example, “transaction”) and change number;</li>
-    <li>the names of the space’s devices (phone model), when they were added and when they last connected;</li>
-    <li>hashes of device tokens, <span class="nw">one-time</span> invitation codes (valid for 72 hours) and the recovery key.</li>
-  </ul>
-  <p>Receipt photos are not synced. You can save the recovery key to Google Password Manager on your device – this happens through the system Credential Manager, and we never receive it. When the last device leaves a space, the server deletes all of the space’s records; a removed device loses access. To prevent abuse, the server temporarily (for up to three hours) counts attempts to create, join or recover a space per IP address.</p>
+  <p>If you create or join a shared budget, your records (accounts, transactions, categories, budgets, goals, debts, templates, recurring payments, assets, meters and readings, shopping lists, warranties without photos, category rules and the main currency) are synced between the members’ devices through our server on Cloudflare (the <span class="nw">kopiyka-sync</span> service, Cloudflare D1 storage). Every record is encrypted on the device with the key of the shared budget (<span class="nw">AES-256-GCM</span>) <strong>before</strong> it is sent; the key travels between your devices only inside the invitation link or the recovery code and never reaches the server, so we cannot read your records. The server keeps the encrypted records, their technical ids, type (for example, “transaction”) and change number; device names (phone model) with the time they were added and last seen; hashes of device tokens, <span class="nw">one-time</span> invitation codes (valid for 72 hours) and the recovery code. Photos of receipts and warranty cards are not synced; sole proprietor settings and tax payment marks stay on each device separately. You can save the recovery code to Google Password Manager on your device through the system Credential Manager; the developer does not receive it. When the last device leaves the shared budget, the server deletes all its records; a removed device loses access. Only Kopiyka Pro can create a shared budget, so the app adds the purchase confirmation signed by Google Play to that request; the server checks the signature and keeps only a hash of the purchase token from it, for up to two days, to limit the number of new budgets. To prevent abuse, the server temporarily (for up to a day) counts attempts to create, join and recover from an IP address.</p>
 
   <h2 id="ai">5. AI features (optional)</h2>
-  <p>Receipt scanning, AI quick entry and the AI assistant work only when you explicitly start them. Then our proxy server (Cloudflare Workers) receives:</p>
+  <p>“Receipt”, “Add by text” and “Assistant” run on Google Gemini and work only when you start them; the app asks for your consent before the first request. In that case the following is sent to our proxy server (Cloudflare Workers):</p>
   <ul>
-    <li>for receipt scanning – the receipt photo you chose and the names of your categories;</li>
-    <li>for quick entry – the text you entered and the names of your categories and accounts;</li>
-    <li>for the AI assistant – your messages, aggregated summaries (monthly income and spending totals, top categories, budgets, goals) and, when your request needs them, the individual transactions or records (accounts, categories, recurring payments) the assistant reads or changes to carry out your request. The chat history with the assistant is kept only on your device and is deleted with the “New chat” button.</li>
+    <li>to scan a receipt – the photo you chose and the names of your categories;</li>
+    <li>to record in words – the text you entered and the names of your categories and accounts;</li>
+    <li>for the assistant – your messages, summaries (total balance, spending and income by month, top categories, budgets, goals, recurring payments, open debts with the names you gave them), the names and balances of accounts, the names of categories and templates and, when your request needs it, individual transactions or records (accounts, categories, recurring payments, assets, meters, shopping lists, warranties, sole proprietor totals) that the assistant reads or changes to do what you asked. The chat history is kept only on your device and is deleted with the “New conversation” button.</li>
   </ul>
-  <p>Voice input (in quick entry and in the assistant) is recognised by your phone’s system speech recognition service (usually Google): the app receives only the finished text, which is then processed the same way as typed text.</p>
-  <p>The proxy forwards the request to the Google Gemini API and returns the result to the app. We do not store request contents or photos. To prevent abuse, the server keeps only daily request counters – one for a random installation ID that is not linked to your identity and one for the IP address the request came from; these counters are deleted automatically after 7 days. Requests are processed by Google under the <a href="https://ai.google.dev/gemini-api/terms">Gemini API Additional Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+  <p>Voice input (in quick entry and in the assistant) is recognized by your phone’s system speech service (usually Google); the app receives only the finished text, which is then handled in the same way as typed text.</p>
+  <p>The proxy server passes the request to the Google Gemini API and returns the result to the app. We do not store the contents of requests or photos. To prevent abuse the server counts requests per day by a random installation id (not linked to your identity) and by IP address; these counters are deleted automatically after 7 days. For free requests the server also keeps how many of the five an installation has used. Google processes the requests under the <a href="https://ai.google.dev/gemini-api/terms">Gemini API Additional Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+  <p>There is a “Report this answer” button under the assistant’s answers. Only if you use it, the developer receives the text of that answer, the reason you chose, your comment, the language and the app version. Reports are kept for up to one year.</p>
 
-  <h2 id="rates">6. Exchange rates</h2>
-  <p>The app downloads official rates from the open API of the National Bank of Ukraine (bank.gov.ua). None of your data is sent.</p>
+  <h2 id="rates">6. Rates, prices and official figures</h2>
+  <p>The app downloads official rates from the open API of the National Bank of Ukraine (bank.gov.ua). If you add cryptocurrency to your net worth, its price comes from the open Binance API (api.binance.com), which receives only the coin code. Official figures for taxes and tariffs and, in the version from our site, information about updates come from stepovyk.github.io. Amounts, quantities and any other data of yours are not sent; these services see only the IP address, as with any request on the internet.</p>
 
   <h2 id="purchases">7. Purchases and app rating</h2>
-  <p>Kopiyka Pro is paid for through Google Play. Payment details are processed by Google; we never receive them. The app only checks the purchase status. After a few weeks of use, the app may suggest rating it through the standard Google Play dialog – the rating and review are processed by Google as well.</p>
+  <p>Kopiyka Pro is paid for through Google Play. Google handles the payment data; the developer does not receive it. To unlock the Pro AI features, the app adds the purchase confirmation signed by Google Play to the request; our server checks it and keeps only a hash of the purchase token, its expiry date and the ids of the installations that use it (up to five); whatever has not been used for 60 days is deleted. Once you have recorded some transactions, the app may suggest rating it through the standard Google Play dialog – Google processes the rating and the review as well.</p>
 
   <h2 id="backups">8. Backups, import and export</h2>
-  <p>You can manually create a backup file or a CSV export – it is saved wherever you choose. If you turn on automatic backups, the app saves a copy every week to its own protected storage on the device (the last five copies) and, if you picked a folder, to that folder too – including a cloud drive folder if you decide so; in that case the data goes only to the service you chose.</p>
-  <p>Statement files (CSV and Excel) that you import, and text or photos you share with Kopiyka from other apps, are processed on the phone (a receipt photo or text is sent to the AI features only when you start scanning or recognition). Android may also include the app’s data in your Google account backup according to your device settings; in that case the monobank token is not restored on another device.</p>
+  <p>You can create a backup file or a CSV by hand – it is saved where you choose. Automatic backups are on by default and can be turned off in settings: the app saves a weekly copy in its own protected storage on the device (the last five) and, if you chose a folder, in that folder too, including a cloud drive folder if you decide so; in that case the data goes only to the service you chose. Before you join a shared budget, it separately saves a copy of your data on the device. Statement files (CSV and Excel) you import and text or photos you share with Kopiyka from other apps are processed on the phone (a receipt photo and text are sent to the AI features only when you start a scan or recognition). Android may also include the app’s data in the backup of your Google account, according to your device settings; the monobank token is not restored on another device in that case.</p>
 
   <h2 id="ads">9. Ads and analytics</h2>
-  <p>The app contains no ads, <span class="nw">third-party</span> trackers or analytics.</p>
+  <p>The app has no ads, <span class="nw">third-party</span> trackers or analytics systems.</p>
 
   <h2 id="permissions">10. Permissions</h2>
   <ul>
-    <li><strong>Internet</strong> – exchange rates, monobank, the shared budget, AI features, purchases.</li>
+    <li><strong>Internet</strong> – rates and prices, monobank, AI features, the shared budget, purchases.</li>
     <li><strong>Notifications</strong> – reminders about payments and budgets (if you want them).</li>
     <li><strong>Biometrics</strong> – app lock (if you want it).</li>
-    <li><strong>Camera</strong> – only through the system camera app when you photograph a receipt.</li>
-    <li><strong>Microphone</strong> – not requested: voice is recognised by the system service through its own interface.</li>
-    <li><strong>Notification access</strong> – only if you turn on automatic bank records; used as described in <a href="#bank-notifications">section 2</a>.</li>
-    <li><strong>Install updates</strong> – only in the version from this website: so Kopiyka can install its new version.</li>
+    <li><strong>Camera</strong> – only through the system camera app when you take a photo of a receipt, a bill or a warranty card.</li>
+    <li><strong>Microphone</strong> – not requested: the system service recognizes speech in its own window.</li>
+    <li><strong>Installing packages</strong> – only in the version from our site, to update the app itself.</li>
+    <li><strong>Notification access</strong> – only if you turn on <span class="nw">auto-record</span> from banks; used as described above.</li>
   </ul>
 
   <h2 id="delete">11. Deleting data</h2>
-  <p>You can delete all data in the app (“Settings → Delete all data”) or by uninstalling it. A phone in a shared space leaves it before deletion; to delete the space’s records from the server, all of its devices must leave the space (or write to us – we will delete the space by its identifier).</p>
+  <p>You can delete all data in “Settings → Backups → Delete all data”; if the device is in a shared budget, it leaves it first. Uninstalling the app erases the data only from the phone, so leave the shared budget before that. Records on the server are erased when the last device leaves or when no device has contacted the server for 12 months. If the app is already uninstalled, restore the budget with the recovery code, remove the old devices and leave it.</p>
 
   <h2 id="children">12. Children</h2>
-  <p>Kopiyka is not intended for children under 13, and we do not knowingly collect their data.</p>
+  <p>The app is intended for adults and does not knowingly collect children’s data.</p>
 
-  <h2 id="changes">13. Changes and contact</h2>
-  <p>We will announce significant changes to this policy in an app update and update the date at the top of this page. Send privacy questions to the developer of Kopiyka – Stepovyk: <a href="mailto:jason.statusom@gmail.com">jason.statusom@gmail.com</a>.</p>
+  <h2 id="changes">13. Changes and contacts</h2>
+  <p>We will announce significant changes to this policy in an app update and update the date at the top of this page. Questions: <a href="mailto:jason.statusom@gmail.com">jason.statusom@gmail.com</a>.</p>
 </div>
 </main>
 <footer>
