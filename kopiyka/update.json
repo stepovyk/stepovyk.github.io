@@ -1,10 +1,10 @@
 {
- "versionCode": 23,
- "versionName": "1.1.0",
- "url": "https://stepovyk.github.io/kopiyka/download/kopiyka-1.1.0.apk",
- "sha256": "a2b5f7a2522c98312b3dbc3d4829e85e7359b963ca632c6a1ed8131cf8b950af",
- "size": 5645898,
+ "versionCode": 59,
+ "versionName": "0.0.0.5.9",
+ "url": "https://stepovyk.github.io/kopiyka/download/kopiyka-0.0.0.5.9.apk",
+ "sha256": "35a3cc724c74646afb4b4222cca19e47500359090855e94b90dba23bfa7ac880",
+ "size": 6384958,
  "minSdk": 26,
- "notesUk": "Копійка 1.1.0 – спільний бюджет для ваших телефонів і родини з наскрізним шифруванням, автозапис оплат зі сповіщень банків і помічник у кожному розділі.",
- "notesEn": "Kopiyka 1.1.0 – a shared, end-to-end encrypted budget for your phones and family, automatic records from bank notifications and the assistant in every section."
+ "notesUk": "Копійка 0.0.0.5.9 – новий вигляд, помічник із графіками, розподіл доходу «Кожна гривня», борги з планом погашення й надійніший спільний бюджет. Усі дані лишаються на місці.",
+ "notesEn": "Kopiyka 0.0.0.5.9 – a new look, an assistant that draws charts, “Every hryvnia” income planning, debts with a payoff plan and a more reliable shared budget. All your data stays in place."
 }

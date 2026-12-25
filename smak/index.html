@@ -28,7 +28,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/FixelDisplay-Bold.woff2?v=fa09f929" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/FixelText-Regular.woff2?v=93bbd464" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=1cf3d1a3">
+<link rel="stylesheet" href="/assets/site.css?v=8729ab53">
 <script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Смак","operatingSystem":"Android 8.0+","applicationCategory":"LifestyleApplication","inLanguage":["uk","en"],"url":"https://stepovyk.github.io/smak/","image":"https://stepovyk.github.io/smak/icon-240.png?v=2c42166c","author":{"@type":"Person","name":"Stepovyk","url":"https://stepovyk.github.io/"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
 </head>
@@ -88,7 +88,7 @@
 <ul class="chips"><li>Безкоштовно</li><li>Без реклами</li><li>Android 8.0+</li></ul>
 <div class="actions actions-start">
   <a class="btn" href="#notify"><svg class="i" aria-hidden="true"><use href="#i-bell"/></svg>Повідомити про вихід</a>
-<span class="soon"><svg class="i" aria-hidden="true"><use href="#i-play"/></svg>Незабаром у Google Play</span>
+<a class="btn btn-g" href="/testers/"><svg class="i" aria-hidden="true"><use href="#i-play"/></svg>Тестувати в Google Play</a>
 
 </div>
   </div>
@@ -155,7 +155,7 @@
       <p class="kicker">Незабаром</p>
       <h2 id="notify-title">Смак скоро в Google Play</h2>
       <p class="mt-sm">Залиште email – напишу один раз, щойно можна буде встановити.</p>
-      <p class="mt-sm muted">Хочете спробувати першими? Позначте пункт про тестування – запрошення прийде на адресу облікового запису Google.</p>
+      <p class="mt-sm">Хочете спробувати вже зараз? <a href="/testers/">Станьте тестувальником</a> – це дві хвилини.</p>
     </div>
     <form class="form" name="notify" method="POST" action="https://www.steppe.workers.dev/api/forms">
   <input type="hidden" name="form-name" value="notify">
@@ -166,11 +166,10 @@
   <div class="fld">
     <label for="n-email">Email</label>
     <input type="email" id="n-email" name="email" autocomplete="email" maxlength="120" required aria-describedby="n-email-hint">
-    <span class="hint" id="n-email-hint">Для тестування – адреса, з якою ви входите в Google Play.</span>
+    <span class="hint" id="n-email-hint">Лише один лист, без розсилок</span>
   </div>
-  <label class="check"><input type="checkbox" name="tester" value="yes"> <span>Хочу тестувати</span></label>
   <div><button class="btn" type="submit"><svg class="i" aria-hidden="true"><use href="#i-bell"/></svg>Повідомити мене</button></div>
-  <p class="note">Адресу використаю лише для листа про вихід і, якщо ви позначили пункт, для запрошення до тестування. <a href="/privacy/">Конфіденційність</a>.</p>
+  <p class="note">Адресу використаю лише для листа про вихід. <a href="/privacy/">Конфіденційність</a>.</p>
 </form>
 
   </div>

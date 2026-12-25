@@ -28,7 +28,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/FixelDisplay-Bold.woff2?v=fa09f929" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/FixelText-Regular.woff2?v=93bbd464" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=1cf3d1a3">
+<link rel="stylesheet" href="/assets/site.css?v=8729ab53">
 <script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Smak","operatingSystem":"Android 8.0+","applicationCategory":"LifestyleApplication","inLanguage":["uk","en"],"url":"https://stepovyk.github.io/en/smak/","image":"https://stepovyk.github.io/smak/icon-240.png?v=2c42166c","author":{"@type":"Person","name":"Stepovyk","url":"https://stepovyk.github.io/"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
 </head>
@@ -88,7 +88,7 @@
 <ul class="chips"><li>Free</li><li>No ads</li><li>Android 8.0+</li></ul>
 <div class="actions actions-start">
   <a class="btn" href="#notify"><svg class="i" aria-hidden="true"><use href="#i-bell"/></svg>Notify me at launch</a>
-<span class="soon"><svg class="i" aria-hidden="true"><use href="#i-play"/></svg>Soon on Google Play</span>
+<a class="btn btn-g" href="/en/testers/"><svg class="i" aria-hidden="true"><use href="#i-play"/></svg>Test on Google Play</a>
 
 </div>
   </div>
@@ -155,7 +155,7 @@
       <p class="kicker">Coming soon</p>
       <h2 id="notify-title">Smak is coming to Google Play</h2>
       <p class="mt-sm">Leave your email – I’ll write once, as soon as you can install it.</p>
-      <p class="mt-sm muted">Want to try it first? Tick the testing box and the invitation will go to your Google account address.</p>
+      <p class="mt-sm">Want to try it now? <a href="/en/testers/">Become a tester</a> – it takes two minutes.</p>
     </div>
     <form class="form" name="notify" method="POST" action="https://www.steppe.workers.dev/api/forms">
   <input type="hidden" name="form-name" value="notify">
@@ -166,11 +166,10 @@
   <div class="fld">
     <label for="n-email">Email</label>
     <input type="email" id="n-email" name="email" autocomplete="email" maxlength="120" required aria-describedby="n-email-hint">
-    <span class="hint" id="n-email-hint">For testing, use the address you sign in to Google Play with.</span>
+    <span class="hint" id="n-email-hint">One email, no newsletters</span>
   </div>
-  <label class="check"><input type="checkbox" name="tester" value="yes"> <span>I want to test</span></label>
   <div><button class="btn" type="submit"><svg class="i" aria-hidden="true"><use href="#i-bell"/></svg>Notify me</button></div>
-  <p class="note">I’ll use your address only for the launch email and, if you ticked the box, the testing invitation. <a href="/en/privacy/">Privacy</a>.</p>
+  <p class="note">I’ll use your address only for the launch email. <a href="/en/privacy/">Privacy</a>.</p>
 </form>
 
   </div>
