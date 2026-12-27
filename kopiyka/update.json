@@ -1,10 +1,10 @@
 {
- "versionCode": 59,
- "versionName": "0.0.0.5.9",
- "url": "https://stepovyk.github.io/kopiyka/download/kopiyka-0.0.0.5.9.apk",
- "sha256": "35a3cc724c74646afb4b4222cca19e47500359090855e94b90dba23bfa7ac880",
- "size": 6384958,
+ "versionCode": 60,
+ "versionName": "0.0.0.6.0",
+ "url": "https://stepovyk.github.io/kopiyka/download/kopiyka-0.0.0.6.0.apk",
+ "sha256": "573fc23cac2802ccee9c795043f907ac08b0d55897fd70d8df6d30add99c1fdb",
+ "size": 6417798,
  "minSdk": 26,
- "notesUk": "Копійка 0.0.0.5.9 – новий вигляд, помічник із графіками, розподіл доходу «Кожна гривня», борги з планом погашення й надійніший спільний бюджет. Усі дані лишаються на місці.",
- "notesEn": "Kopiyka 0.0.0.5.9 – a new look, an assistant that draws charts, “Every hryvnia” income planning, debts with a payoff plan and a more reliable shared budget. All your data stays in place."
+ "notesUk": "Копійка 0.0.0.6.0 – застосунок працює швидше, а помічник точно рахує й відповідає за кілька секунд. Усі дані лишаються на місці.",
+ "notesEn": "Kopiyka 0.0.0.6.0 – the app is faster, and the assistant gets the numbers right and answers in seconds. All your data stays in place."
 }
