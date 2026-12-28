@@ -1,10 +1,10 @@
 {
- "versionCode": 60,
- "versionName": "0.0.0.6.0",
- "url": "https://stepovyk.github.io/kopiyka/download/kopiyka-0.0.0.6.0.apk",
- "sha256": "573fc23cac2802ccee9c795043f907ac08b0d55897fd70d8df6d30add99c1fdb",
- "size": 6417798,
+ "versionCode": 61,
+ "versionName": "0.0.0.6.1",
+ "url": "https://stepovyk.github.io/kopiyka/download/kopiyka-0.0.0.6.1.apk",
+ "sha256": "640e0d7eb9d43588f8e136a6c8f2112f26a8fa09d35479e1e83b322915fe7495",
+ "size": 7046353,
  "minSdk": 26,
- "notesUk": "Копійка 0.0.0.6.0 – застосунок працює швидше, а помічник точно рахує й відповідає за кілька секунд. Усі дані лишаються на місці.",
- "notesEn": "Kopiyka 0.0.0.6.0 – the app is faster, and the assistant gets the numbers right and answers in seconds. All your data stays in place."
+ "notesUk": "Копійка 0.0.0.6.1 – застосунок одягається за порою року, іконки стали більшими, а кнопки зрозумілішими. Усі дані лишаються на місці.",
+ "notesEn": "Kopiyka 0.0.0.6.1 – the app dresses for the season, icons are bigger and buttons are clearer. All your data stays in place."
 }
