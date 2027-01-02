@@ -291,8 +291,8 @@ legend{padding:0}
 .toc a{display:inline-flex;align-items:center;min-height:36px;color:var(--soft);text-decoration:none;transition:color .15s}
 @media (hover:hover){.toc a:hover{color:var(--accent-text)}}
 .doc.prose,.doc .prose{padding-top:0}
-.releases{margin:28px 0;padding:0;list-style:none;display:grid;gap:16px}
-.release{background:var(--surface);border-radius:var(--r-card);padding:28px}
+.releases{margin:28px 0;padding:0;list-style:none;display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+.release{background:var(--surface);border-radius:var(--r-card);padding:28px;overflow-wrap:anywhere}
 .release-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px}
 .prose .release-head h2{margin:0}
 .release-head time{color:var(--muted);font-size:16px}

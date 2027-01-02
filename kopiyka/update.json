@@ -1,10 +1,10 @@
 {
- "versionCode": 61,
- "versionName": "0.0.0.6.1",
- "url": "https://stepovyk.github.io/kopiyka/download/kopiyka-0.0.0.6.1.apk",
- "sha256": "640e0d7eb9d43588f8e136a6c8f2112f26a8fa09d35479e1e83b322915fe7495",
- "size": 7046353,
+ "versionCode": 88,
+ "versionName": "0.0.0.8.8",
+ "url": "https://stepovyk.github.io/kopiyka/download/kopiyka-0.0.0.8.8.apk",
+ "sha256": "d2f112bcdc1707472cfba3b5a1be47ff2a91cd2529dca4e05aa46f86502debde",
+ "size": 8311676,
  "minSdk": 26,
- "notesUk": "Копійка 0.0.0.6.1 – застосунок одягається за порою року, іконки стали більшими, а кнопки зрозумілішими. Усі дані лишаються на місці.",
- "notesEn": "Kopiyka 0.0.0.6.1 – the app dresses for the season, icons are bigger and buttons are clearer. All your data stays in place."
+ "notesUk": "Копійка 0.0.0.8.8 – групи рахунків і рахунок лише для мене. Усі дані лишаються на місці.",
+ "notesEn": "Kopiyka 0.0.0.8.8 – account groups and an account only for me. All your data stays in place."
 }

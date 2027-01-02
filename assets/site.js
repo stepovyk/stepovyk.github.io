@@ -19,6 +19,9 @@
     try { await navigator.clipboard.writeText(url); say(copied); } catch (_) { say(url); }
   }));
 
+  const computer = document.querySelector('[data-computer]');
+  if (computer && matchMedia('(min-width: 900px) and (hover: hover)').matches && !document.referrer.startsWith(location.origin)) location.replace(computer.href);
+
   document.querySelectorAll('.viewer').forEach(viewer => {
     const big = viewer.querySelector('img');
     viewer.closest('.gallery').querySelectorAll('.shots a').forEach(a => a.addEventListener('click', e => {
