@@ -1,10 +1,10 @@
 {
- "versionCode": 88,
- "versionName": "0.0.0.8.8",
- "url": "https://stepovyk.github.io/kopiyka/download/kopiyka-0.0.0.8.8.apk",
- "sha256": "d2f112bcdc1707472cfba3b5a1be47ff2a91cd2529dca4e05aa46f86502debde",
- "size": 8311676,
+ "versionCode": 93,
+ "versionName": "0.0.0.9.3",
+ "url": "https://stepovyk.github.io/kopiyka/download/kopiyka-0.0.0.9.3.apk",
+ "sha256": "9c777a94af1a6a8ca08b1fbaac384ae6d1cc871e2c21da1d55bfd951d08da0c0",
+ "size": 8332845,
  "minSdk": 26,
- "notesUk": "Копійка 0.0.0.8.8 – групи рахунків і рахунок лише для мене. Усі дані лишаються на місці.",
- "notesEn": "Kopiyka 0.0.0.8.8 – account groups and an account only for me. All your data stays in place."
+ "notesUk": "Копійка 0.0.0.9.3 – розумніші правила й календар телефона. Усі дані лишаються на місці.",
+ "notesEn": "Kopiyka 0.0.0.9.3 – smarter rules and your phone calendar. All your data stays in place."
 }
